@@ -21,11 +21,12 @@ Champion Gym is a NeoForge mod for Cobblemon that works with
 ## How to play
 
 1. **Become champion** by completing any RCT series.
-2. **Craft the Gym Board**: gold ingot, Trainer Card, gold ingot on top of three smooth stones.
+2. **Craft the Gym Board**: a champion's trophy, so it is not cheap.
 
    ```
-   Gold   Trainer Card   Gold
-   Stone  Stone          Stone
+   Gold block   Diamond block  Gold block
+   Gold block   Trainer Card   Gold block
+   Obsidian     Obsidian       Obsidian
    ```
 3. **Place it** in your gym and right-click. The first champion to use a board owns it.
 4. **Pick a badge**, then press *Open gym*. Badges are locked while the gym is open.
