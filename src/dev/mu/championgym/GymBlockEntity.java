@@ -240,7 +240,7 @@ final class GymBlockEntity extends BlockEntity {
                 challenger = mob.getUUID();
                 origin = at;
                 trainerId = id;
-                difficulty = random.nextInt(5);
+                difficulty = Gym.difficulty(badge, random.nextInt(100));
                 waited = stuck = missing = 0;
                 setChanged();
                 return;

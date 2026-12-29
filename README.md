@@ -49,13 +49,25 @@ battle copies: your real party keeps its levels. Bag items are not allowed.
 
 - Teams come from RCT's regular single-battle trainers whose level is closest to your badge.
   Gym leaders and rivals are left out.
-- Each one rolls a random AI, shown as stars:
+- Each one rolls an AI, shown as stars. The higher the badge, the better the odds of a strong one:
 
   | Stars | AI |
   |---|---|
   | ★ | random moves (Cobblemon) |
   | ★★ to ★★★★ | Cobblemon's Strong AI, skill 1, 3 and 5 |
   | ★★★★★ | RCT API's AI |
+
+  | Badge | ★ | ★★ | ★★★ | ★★★★ | ★★★★★ |
+  |---|---|---|---|---|---|
+  | 1 | 70% | 30% | | | |
+  | 2 | 55% | 30% | 15% | | |
+  | 3 | 40% | 30% | 20% | 10% | |
+  | 4 | 25% | 25% | 25% | 15% | 10% |
+  | 5 | 15% | 20% | 30% | 20% | 15% |
+  | 6 | 10% | 15% | 25% | 30% | 20% |
+  | 7 | 5% | 10% | 20% | 35% | 30% |
+  | 8 | | 5% | 15% | 35% | 45% |
+  | Champion | | | 2% | 8% | 90% |
 
 - They appear 40 to 64 blocks away, walk to the board, open doors, and cross deep water by boat.
 - After the battle, or after waiting 5 minutes for you, they walk back and leave.
