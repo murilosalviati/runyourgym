@@ -99,9 +99,7 @@ The settings belong to the installation (`config/runyourgym-common.toml`), not t
 
 ## Tested and untested
 
-Tried in game on NeoForge: the board screen, challengers arriving and walking away, and the boat crossing.
-The Fabric build loads on a Fabric server but has not been played yet.
-Not yet tried in game: the challenger name, the language option and the configurable levels.
+Played on NeoForge and Fabric. Not every feature has been checked in game on both.
 
 ## Building
 
