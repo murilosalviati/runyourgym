@@ -1,0 +1,37 @@
+plugins {
+    id 'fabric-loom' version '1.11.8'
+}
+
+version = '1.0'
+base { archivesName = 'runyourgym-fabric' }
+
+repositories {
+    exclusiveContent {
+        forRepository { maven { url = 'https://api.modrinth.com/maven' } }
+        filter { includeGroup 'maven.modrinth' }
+    }
+}
+
+dependencies {
+    minecraft 'com.mojang:minecraft:1.21.1'
+    mappings loom.officialMojangMappings()
+    modImplementation 'net.fabricmc:fabric-loader:0.19.5'
+    modImplementation 'net.fabricmc.fabric-api:fabric-api:0.116.19+1.21.1'
+    modImplementation 'net.fabricmc:fabric-language-kotlin:1.14.4+kotlin.2.5.0'
+    // Versoes pelo id do Modrinth: Cobblemon, RCT, RCT API, Forge Config API Port, Architectury.
+    modImplementation 'maven.modrinth:cobblemon:PdOzYHKU'
+    modImplementation 'maven.modrinth:rctmod:EzBXxYAL'
+    modImplementation 'maven.modrinth:rctapi:DoQNDXAU'
+    modImplementation 'maven.modrinth:forge-config-api-port:N5qzq0XV'
+    modImplementation 'maven.modrinth:architectury-api:WklfM1A0'
+}
+
+// O codigo comum fica fora desta pasta; o NeoForge compila a mesma fonte.
+sourceSets.main {
+    java.srcDirs = ['../common/java', 'java']
+    resources.srcDirs = ['../common/resources', 'resources']
+}
+
+loom { accessWidenerPath = file('resources/runyourgym.accesswidener') }
+
+java { toolchain { languageVersion = JavaLanguageVersion.of(21) } }

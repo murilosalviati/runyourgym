@@ -1,1 +1,0 @@
-{"type":"minecraft:crafting_shaped","category":"misc","pattern":["GDG","GTG","OOO"],"key":{"G":{"item":"minecraft:gold_block"},"D":{"item":"minecraft:diamond_block"},"T":{"item":"rctmod:trainer_card"},"O":{"item":"minecraft:obsidian"}},"result":{"id":"championgym:gym_board","count":1}}

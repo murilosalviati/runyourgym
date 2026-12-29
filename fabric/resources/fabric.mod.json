@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "runyourgym",
+  "version": "1.0",
+  "name": "Run Your Gym",
+  "description": "After becoming champion, open your own gym and face challengers.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.mu.runyourgym.RunYourGymFabric"],
+    "client": ["dev.mu.runyourgym.RunYourGymFabricClient"]
+  },
+  "accessWidener": "runyourgym.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.16",
+    "fabric-api": "*",
+    "minecraft": "1.21.1",
+    "cobblemon": ">=1.8",
+    "rctmod": ">=0.19",
+    "rctapi": ">=0.16",
+    "forgeconfigapiport": "*"
+  }
+}

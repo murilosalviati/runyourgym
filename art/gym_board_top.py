@@ -27,4 +27,4 @@ img.paste(ball, mask=circle)
 # um respiro dourado em volta da bola
 framed = Image.new('RGB', (2112, 2112), GOLD)
 framed.paste(img, (90, 90))
-framed.resize((OUT, OUT), Image.LANCZOS).save('res/assets/championgym/textures/block/gym_board_top.png')
+framed.resize((OUT, OUT), Image.LANCZOS).save('common/resources/assets/runyourgym/textures/block/gym_board_top.png')

@@ -1,1 +1,0 @@
-{"variants":{"facing=north":{"model":"championgym:block/gym_board"},"facing=east":{"model":"championgym:block/gym_board","y":90},"facing=south":{"model":"championgym:block/gym_board","y":180},"facing=west":{"model":"championgym:block/gym_board","y":270}}}

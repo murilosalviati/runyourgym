@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"runyourgym:block/gym_board"},"facing=east":{"model":"runyourgym:block/gym_board","y":90},"facing=south":{"model":"runyourgym:block/gym_board","y":180},"facing=west":{"model":"runyourgym:block/gym_board","y":270}}}

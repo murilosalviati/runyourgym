@@ -1,1 +1,4 @@
 build/
+fabric/build/
+fabric/.gradle/
+fabric/run/
