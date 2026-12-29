@@ -11,7 +11,7 @@ final class Gym {
     // Chance (%) de cada dificuldade, de 1 a 5 estrelas, por insignia; a ultima linha e o Campeao.
     static final int[][] ODDS = {
             {70, 30, 0, 0, 0}, {55, 30, 15, 0, 0}, {40, 30, 20, 10, 0}, {25, 25, 25, 15, 10},
-            {15, 20, 30, 20, 15}, {10, 15, 25, 30, 20}, {5, 10, 20, 35, 30}, {0, 5, 15, 35, 45},
+            {15, 20, 30, 20, 15}, {0, 20, 30, 30, 20}, {0, 10, 25, 35, 30}, {0, 5, 15, 35, 45},
             {0, 0, 2, 8, 90}};
 
     /** Dificuldade de 0 a 4 para um sorteio de 0 a 99. */
