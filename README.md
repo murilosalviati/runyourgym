@@ -36,7 +36,9 @@ The board keeps count of your defenses and losses.
 
 ## Badges and levels
 
-| Badge | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | League |
+Badges 1 to 8 make you a gym leader. Choose **Champion** to be challenged as the champion, at level 100.
+
+| Badge | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | Champion |
 |---|---|---|---|---|---|---|---|---|---|
 | Level | 15 | 25 | 35 | 45 | 55 | 65 | 75 | 85 | 100 |
 
@@ -67,7 +69,7 @@ battle copies: your real party keeps its levels. Bag items are not allowed.
 *Mods → Champion Gym → Config*
 
 - **Portuguese**: the mod is in English by default, whatever the game language. Turn this on for Portuguese.
-- **Badge 1–8 and League level**: any value from 1 to 100.
+- **Badge 1–8 levels** (1 to 99) and **Champion level** (1 to 100). No badge goes above the champion level.
 
 The settings belong to the installation (`config/championgym-common.toml`), not to each player.
 

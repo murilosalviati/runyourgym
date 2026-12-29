@@ -15,14 +15,16 @@ final class Settings {
                 .define("portuguese", false);
         builder.comment("Battle level of each badge");
         for (int i = 0; i < CAPS.length; i++) {
-            String key = i == CAPS.length - 1 ? "league" : "badge" + (i + 1);
-            CAPS[i] = builder.translation("championgym.configuration." + key).defineInRange(key, Gym.CAPS[i], 1, 100);
+            String key = i == CAPS.length - 1 ? "champion" : "badge" + (i + 1);
+            CAPS[i] = builder.translation("championgym.configuration." + key).defineInRange(key, Gym.CAPS[i], 1, i == CAPS.length - 1 ? 100 : 99);
         }
         SPEC = builder.build();
     }
 
     static int cap(int badge) {
-        return SPEC.isLoaded() ? CAPS[badge].get() : Gym.CAPS[badge];
+        if (!SPEC.isLoaded()) return Gym.CAPS[badge];
+        // Nenhum ginasio passa do nivel do campeao.
+        return Math.min(CAPS[badge].get(), CAPS[CAPS.length - 1].get());
     }
 
     static boolean portuguese() {
